@@ -1,0 +1,73 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.container{
+    border-radius: 4px;
+    width: 380px;
+    height: 550px;
+    border: 1px solid plum;
+    margin: auto;
+}
+
+.fotinha img{
+    height: 180px;
+    width: 250px;
+    display: block;
+    margin: auto;
+    margin-top: 10px;
+}
+
+p{
+    margin: 10px;
+    text-align: center;
+    font-size: medium;
+}
+
+.buttons{
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#button1{
+    color: white;
+    height: 50px;
+    background-color: blue;
+    border-radius: 7px;
+}
+
+#button2{
+    color: white;
+    height: 50px;
+    background-color: orange;
+    border-radius: 7px;
+}
+
+#button3{
+    color: white;
+    height: 50px;
+    background-color: red;
+    border-radius: 7px;
+}
+
+.contador{
+    margin: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+}
+
+#p1{
+    color: blue;
+}
+#p2{
+    color: orange;
+}
+#p3{
+    color: red;
+}
